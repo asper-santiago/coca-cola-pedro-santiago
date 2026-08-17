@@ -124,3 +124,156 @@ footer{
     width: 25px;
     height: 25px;
 }
+@media (max-width: 900px) {
+
+    .linha {
+        padding: 10px 30px;
+    }
+
+    .cabecalho {
+        padding: 15px 30px;
+        align-items: center;
+    }
+
+    .botoes {
+        display: flex;
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 5px;
+    }
+
+    .botao {
+        padding: 8px 10px;
+        font-size: 15px;
+    }
+
+    .textos {
+        padding: 12px 50px;
+    }
+
+    .marcas {
+        flex-wrap: wrap;
+        justify-content: center;
+    }
+
+    .promocao {
+        width: 90%;
+        margin: 50px 0;
+    }
+
+    footer {
+        padding: 20px 40px;
+    }
+}
+@media (max-width: 600px) {
+
+    .linha {
+        padding: 8px 10px;
+        justify-content: center;
+    }
+
+    .links_linha {
+        flex-wrap: wrap;
+        justify-content: center;
+    }
+
+    .link {
+        font-size: 11px;
+        padding: 5px 8px;
+    }
+
+    .cabecalho {
+        padding: 15px;
+        flex-direction: column;
+        gap: 20px;
+    }
+
+    .logo img {
+        max-width: 180px;
+    }
+
+    .botoes {
+        width: 100%;
+        display: flex;
+        flex-wrap: wrap;
+        justify-content: center;
+    }
+
+    .botao {
+        font-size: 14px;
+        padding: 8px;
+    }
+
+    .img_central {
+        width: 100%;
+        height: auto;
+    }
+
+    .textos {
+        padding: 20px;
+    }
+
+    .h1 {
+        padding: 20px 0;
+        font-size: 28px;
+    }
+
+    .textos p {
+        font-size: 16px;
+        line-height: 1.5;
+    }
+
+    .marcas {
+        display: grid;
+        grid-template-columns: 1fr 1fr;
+        gap: 20px;
+        padding: 20px;
+    }
+
+    .marcas img {
+        width: 100%;
+        max-width: 140px;
+        height: auto;
+        margin: auto;
+    }
+
+    .promocao {
+        width: calc(100% - 30px);
+        height: auto;
+        min-height: 400px;
+        margin: 30px 15px;
+        background-position: center;
+        background-size: cover;
+    }
+
+    .texto_promocao {
+        width: auto;
+        padding: 30px;
+    }
+
+    .titulo_promocao {
+        font-size: 26px;
+        padding-bottom: 20px;
+    }
+
+    .texto_promocao p {
+        line-height: 1.5;
+    }
+
+    .participe {
+        width: 100%;
+        padding: 12px 20px;
+        margin-top: 30px;
+    }
+
+    footer {
+        padding: 25px 20px;
+        flex-direction: column;
+        align-items: center;
+        gap: 20px;
+    }
+
+    .redes {
+        margin-top: 0;
+    }
+}
